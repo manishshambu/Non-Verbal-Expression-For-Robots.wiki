@@ -100,6 +100,7 @@ A final demo will consist of the Kinova MOVO performing a monologue or a series 
 (https://www.researchgate.net/publication/285574233_Automated_extraction_and_validation_of_children's_gait_parameters_with_the_Kinect)
 
 [3]
+![](https://github.com/manishshambu/Non-Verbal-Expression-For-Robots/blob/master/HRIProcess.png)
 
 
 
